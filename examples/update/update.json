@@ -1,0 +1,8 @@
+{
+  "version": "0.1.1",
+  "url": "./Agent-OS-Setup-0.1.1.exe",
+  "sha256": "请填写安装包的64位sha256",
+  "size": 0,
+  "publishedAt": "2026-12-05",
+  "notes": "修复若干问题，优化体验。"
+}

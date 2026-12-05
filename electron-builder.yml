@@ -1,0 +1,30 @@
+appId: cn.weaigo.agentos
+productName: Agent OS
+copyright: Copyright © 2026 WE-AIGO
+directories:
+  output: release
+  buildResources: assets
+files:
+  - dist/**
+  - dist-electron/**
+  - assets/**
+  - package.json
+asar: true
+win:
+  target:
+    - nsis
+  icon: assets/icon.ico
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Agent OS
+  runAfterFinish: true
+  deleteAppDataOnUninstall: false
+  differentialPackage: true
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+  artifactName: Agent-OS-Setup-${version}.${ext}

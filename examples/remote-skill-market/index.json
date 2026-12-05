@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Agent OS 示例技能市场",
+    "version":  1,
+    "skills":  [
+                   {
+                       "id":  "sample-skill",
+                       "name":  "远程市场示例技能",
+                       "version":  "1.0.0",
+                       "description":  "远程技能市场示例，输出一段文字。",
+                       "url":  "./skills/sample-skill.zip",
+                       "sha256":  "4953cf0f7a1addbc2e440d9719666d27d70611ce5e51344fda7545bca9c2918d",
+                       "size":  659,
+                       "permissions":  [
+                                           "script"
+                                       ],
+                       "requiresBins":  [
+                                            "python"
+                                        ],
+                       "author":  "Agent OS",
+                       "homepage":  ""
+                   }
+               ]
+}

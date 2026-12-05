@@ -1,0 +1,150 @@
+/* Agent OS Design System 1.0 — shared primitives
+ * Use these classes for new modules. Existing Tailwind pages can adopt them progressively.
+ */
+
+.aos-card {
+  background: var(--aos-surface);
+  border: 1px solid var(--aos-line);
+  border-radius: var(--aos-radius-lg);
+  box-shadow: var(--aos-shadow-card);
+}
+.aos-panel {
+  background: var(--aos-surface-strong);
+  border: 1px solid var(--aos-line);
+  border-radius: var(--aos-radius-md);
+}
+.aos-section-title {
+  color: var(--aos-ink);
+  font-size: var(--aos-text-section);
+  font-weight: 700;
+}
+.aos-meta {
+  color: var(--aos-ink-soft);
+  font-size: var(--aos-text-meta);
+}
+.aos-divider {
+  height: 1px;
+  background: var(--aos-line-soft);
+  border: 0;
+}
+
+.aos-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 13px;
+  border: 1px solid var(--aos-line-strong);
+  border-radius: var(--aos-radius-sm);
+  background: var(--aos-surface-strong);
+  color: var(--aos-ink-soft);
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+.aos-btn:hover {
+  background: var(--aos-surface-alt);
+  border-color: var(--aos-accent);
+  color: var(--aos-ink);
+}
+.aos-btn-primary {
+  background: var(--aos-accent);
+  border-color: var(--aos-accent);
+  color: #fff;
+}
+.aos-btn-primary:hover {
+  background: var(--aos-accent-dark);
+  border-color: var(--aos-accent-dark);
+  color: #fff;
+}
+.aos-btn-gold {
+  background: var(--aos-gold);
+  border-color: var(--aos-gold);
+  color: #fff;
+}
+.aos-btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--aos-ink-soft);
+}
+.aos-btn-ghost:hover {
+  background: var(--aos-accent-soft);
+  color: var(--aos-accent-dark);
+}
+.aos-btn-danger {
+  color: var(--aos-danger);
+  border-color: var(--aos-danger-soft);
+}
+.aos-btn-danger:hover {
+  background: var(--aos-danger-soft);
+  color: var(--aos-danger);
+}
+
+.aos-input {
+  width: 100%;
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--aos-line-strong);
+  border-radius: var(--aos-radius-sm);
+  background: var(--aos-surface-strong);
+  color: var(--aos-ink);
+  font-size: var(--aos-text-body);
+  outline: none;
+}
+.aos-input:focus {
+  border-color: var(--aos-accent);
+  box-shadow: 0 0 0 3px var(--aos-accent-soft);
+}
+
+.aos-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 22px;
+  padding: 0 9px;
+  border: 1px solid var(--aos-line);
+  border-radius: var(--aos-radius-pill);
+  background: var(--aos-surface-alt);
+  color: var(--aos-ink-soft);
+  font-size: 10.5px;
+  font-weight: 650;
+}
+.aos-badge-success { color: var(--aos-success); background: var(--aos-success-soft); border-color: transparent; }
+.aos-badge-warning { color: var(--aos-warning); background: var(--aos-warning-soft); border-color: transparent; }
+.aos-badge-danger { color: var(--aos-danger); background: var(--aos-danger-soft); border-color: transparent; }
+.aos-badge-accent { color: var(--aos-accent-dark); background: var(--aos-accent-soft); border-color: transparent; }
+
+.aos-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--aos-ink-faint);
+  display: inline-block;
+}
+.aos-status-dot.ok { background: var(--aos-success); }
+.aos-status-dot.warn { background: var(--aos-warning); }
+.aos-status-dot.err { background: var(--aos-danger); }
+
+.aos-empty {
+  padding: 40px 16px;
+  text-align: center;
+}
+.aos-empty-title {
+  margin-top: 8px;
+  color: var(--aos-ink);
+  font-size: 14px;
+  font-weight: 650;
+}
+.aos-empty-sub {
+  margin-top: 4px;
+  color: var(--aos-ink-soft);
+  font-size: var(--aos-text-meta);
+}
+
+.aos-code {
+  font-family: var(--aos-font-mono);
+  font-size: 11.5px;
+}

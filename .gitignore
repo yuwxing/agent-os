@@ -1,0 +1,18 @@
+node_modules
+dist
+dist-electron
+release
+release*/
+outputs
+*.log
+*.zip
+*.exe
+.DS_Store
+# 本地数据：任务、记忆和模型设置只存在用户自己电脑上，不进代码库
+agent-os-data.json
+*.db
+*.db-shm
+*.db-wal
+
+__pycache__/
+*.pyc

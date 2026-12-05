@@ -1,0 +1,75 @@
+/* Agent OS Design System 1.0 — design tokens
+ * Visual source of truth: the Agent OS main shell (guofeng theme).
+ * Every module must consume these tokens instead of introducing new colors.
+ */
+:root {
+  /* Ink */
+  --aos-ink: #25332b;
+  --aos-ink-strong: #18241d;
+  --aos-ink-soft: #5d7162;
+  --aos-ink-faint: #91a393;
+
+  /* Paper & surfaces */
+  --aos-paper: #eaf4ea;
+  --aos-paper-soft: #f4faf3;
+  --aos-paper-deep: #dfeee0;
+  --aos-surface: rgba(250, 255, 248, 0.9);
+  --aos-surface-strong: #fbfff9;
+  --aos-surface-alt: rgba(233, 244, 232, 0.68);
+  --aos-sidebar-top: #14271e;
+  --aos-sidebar-bottom: #1d3327;
+
+  /* Lines */
+  --aos-line: rgba(124, 158, 130, 0.38);
+  --aos-line-soft: rgba(137, 170, 137, 0.24);
+  --aos-line-strong: rgba(116, 155, 124, 0.55);
+
+  /* Brand accents */
+  --aos-accent: #4f7f63;
+  --aos-accent-dark: #3e6b52;
+  --aos-accent-soft: rgba(79, 127, 99, 0.12);
+  --aos-jade: #2f5e49;
+  --aos-jade-soft: rgba(47, 94, 73, 0.1);
+  --aos-gold: #a89e70;
+  --aos-gold-strong: #8a7c4d;
+  --aos-gold-soft: rgba(168, 158, 112, 0.16);
+
+  /* Semantic */
+  --aos-success: #2f7a5a;
+  --aos-success-soft: rgba(47, 122, 90, 0.12);
+  --aos-warning: #a07a2c;
+  --aos-warning-soft: rgba(160, 122, 44, 0.12);
+  --aos-danger: #b34a3f;
+  --aos-danger-soft: rgba(179, 74, 63, 0.11);
+  --aos-info: var(--aos-accent);
+  --aos-info-soft: var(--aos-accent-soft);
+
+  /* Radius */
+  --aos-radius-xs: 6px;
+  --aos-radius-sm: 8px;
+  --aos-radius-md: 12px;
+  --aos-radius-lg: 16px;
+  --aos-radius-xl: 20px;
+  --aos-radius-pill: 999px;
+
+  /* Elevation */
+  --aos-shadow-card: 0 18px 48px -30px rgba(35, 63, 44, 0.45), 0 1px 0 rgba(255, 255, 255, 0.72) inset;
+  --aos-shadow-pop: 0 20px 48px -24px rgba(23, 43, 33, 0.35);
+
+  /* Typography */
+  --aos-font-ui: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+  --aos-font-serif: "Noto Serif SC", "Songti SC", "STSong", "Microsoft YaHei", serif;
+  --aos-font-mono: "Cascadia Code", Consolas, "Courier New", monospace;
+  --aos-text-page: 20px;
+  --aos-text-section: 15px;
+  --aos-text-body: 13.5px;
+  --aos-text-meta: 11.5px;
+
+  /* Spacing */
+  --aos-space-1: 4px;
+  --aos-space-2: 8px;
+  --aos-space-3: 12px;
+  --aos-space-4: 16px;
+  --aos-space-5: 20px;
+  --aos-space-6: 24px;
+}
